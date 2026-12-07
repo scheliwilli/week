@@ -356,6 +356,15 @@ h1 span {
   background: #f7f8f5;
 }
 
+.consultation-block {
+  margin-top: 12px;
+  background: var(--green-pale);
+}
+
+.consultation-block h4 {
+  color: var(--green-dark);
+}
+
 .deadline-block h4 {
   margin-bottom: 5px;
 }
