@@ -12,8 +12,7 @@
    ```
 
    При первом push Git Credential Manager может открыть окно входа GitHub.
-3. Workflow автоматически включит GitHub Pages и опубликует сайт по адресу `https://scheliwilli.github.io/week/`.
-
-Если Pages отключены политикой аккаунта или организации, открой **Settings → Pages** и выбери **GitHub Actions** в разделе **Build and deployment → Source**.
+3. В репозитории открой **Settings → Pages** и выбери **GitHub Actions** в разделе **Build and deployment → Source**.
+4. После успешного запуска workflow страница будет доступна по адресу `https://scheliwilli.github.io/week/`.
 
 Файлы из локальной папки `tmp/` в репозиторий не добавляются. Отметки чек-листа сохраняются только в браузере на устройстве посетителя.
